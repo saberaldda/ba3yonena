@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Himayemizde — Orphan Sponsorship Platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#001828"/>
+      <stop offset="0.55" stop-color="#002240"/>
+      <stop offset="1" stop-color="#00111e"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#089CF4"/>
+      <stop offset="1" stop-color="#1ab0ff"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.2" r="0.55">
+      <stop offset="0" stop-color="#089CF4" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#089CF4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="red" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E31E27"/>
+      <stop offset="1" stop-color="#ff3040"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#glow)"/>
+
+  <!-- Decorative diamond motif (logo echo) -->
+  <g transform="translate(76,210)" opacity="0.07" fill="#E31E27">
+    <path d="M20,0 L40,20 L20,40 L0,20 Z"/>
+    <path d="M40,20 L60,40 L40,60 L20,40 Z"/>
+    <path d="M20,40 L40,60 L20,80 L0,60 Z"/>
+    <path d="M0,20 L20,40 L0,60 L-20,40 Z"/>
+  </g>
+
+  <g transform="translate(80,58)">
+    <text x="0" y="0"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+      font-size="20" font-weight="600" letter-spacing="6" fill="url(#blue)">CHARITY PLATFORM</text>
+
+    <!-- Arabic title — no direction attr, flows left→right from x=0 -->
+    <text x="0" y="74"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+      font-size="72" font-weight="800" fill="#f0f8ff">بأعيننا</text>
+
+    <text x="2" y="106"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+      font-size="21" font-weight="300" fill="#AFBECB" letter-spacing="5">Himayemizde</text>
+
+    <text x="0" y="138"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+      font-size="20" fill="#7aadcf">Orphan sponsorship — registration, sponsor portal, push notifications.</text>
+
+    <text x="0" y="165"
+      font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"
+      font-size="16" fill="#4a7a9b">Trilingual AR / EN / TR · RTL · Firebase FCM · Laravel 8 + Livewire 2</text>
+
+    <g transform="translate(0,202)" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="14">
+      <rect x="0" y="0" width="490" height="36" rx="6" fill="#00111e" stroke="#005D9F"/>
+      <text x="14" y="23" fill="#4a7a9b">🌐</text>
+      <text x="36" y="23" fill="#089CF4">orphans.denizfeneri.org</text>
+      <text x="262" y="23" fill="#005D9F"> · </text>
+      <text x="278" y="23" fill="#4a7a9b">Laravel 8 · Passport · Firebase · MySQL</text>
+    </g>
+  </g>
+
+  <!-- Mock sponsor portal card -->
+  <g transform="translate(876,58)" opacity="0.93">
+    <rect x="0" y="0" width="268" height="214" rx="12" fill="#00111e" stroke="#005D9F"/>
+    <!-- Header -->
+    <rect x="0" y="0" width="268" height="40" rx="12" fill="#002E54"/>
+    <rect x="0" y="28" width="268" height="12" fill="#002E54"/>
+    <!-- Red diamond icon -->
+    <g transform="translate(14,15)" fill="#E31E27">
+      <path d="M8,0 L13,5 L8,10 L3,5 Z"/>
+    </g>
+    <text x="30" y="25"
+      font-family="ui-sans-serif, sans-serif"
+      font-size="10" fill="#f0f8ff" font-weight="700">بوابة الكفيل · Sponsor Portal</text>
+
+    <!-- Stats -->
+    <rect x="10" y="52" width="76" height="44" rx="6" fill="#001828"/>
+    <text x="48" y="72" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#089CF4" text-anchor="middle">3,240</text>
+    <text x="48" y="87" font-family="ui-sans-serif, sans-serif" font-size="8" fill="#AFBECB" text-anchor="middle">Orphans</text>
+
+    <rect x="98" y="52" width="76" height="44" rx="6" fill="#001828"/>
+    <text x="136" y="72" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#E31E27" text-anchor="middle">1,850</text>
+    <text x="136" y="87" font-family="ui-sans-serif, sans-serif" font-size="8" fill="#AFBECB" text-anchor="middle">Sponsored</text>
+
+    <rect x="186" y="52" width="72" height="44" rx="6" fill="#001828"/>
+    <text x="222" y="72" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#089CF4" text-anchor="middle">12</text>
+    <text x="222" y="87" font-family="ui-sans-serif, sans-serif" font-size="8" fill="#AFBECB" text-anchor="middle">Countries</text>
+
+    <!-- Form rows -->
+    <rect x="10" y="108" width="248" height="8" rx="3" fill="#002E54"/>
+    <rect x="10" y="123" width="210" height="8" rx="3" fill="#001828"/>
+    <rect x="10" y="138" width="230" height="8" rx="3" fill="#002E54"/>
+    <rect x="10" y="153" width="185" height="8" rx="3" fill="#001828"/>
+
+    <!-- Buttons -->
+    <rect x="10" y="172" width="118" height="22" rx="5" fill="url(#blue)"/>
+    <text x="69" y="186"
+      font-family="ui-sans-serif, sans-serif"
+      font-size="9" font-weight="700" fill="#001828" text-anchor="middle">تسجيل يتيم · Register</text>
+
+    <rect x="140" y="172" width="118" height="22" rx="5" fill="#002E54" stroke="#089CF4" stroke-width="1"/>
+    <text x="199" y="186"
+      font-family="ui-sans-serif, sans-serif"
+      font-size="9" font-weight="600" fill="#089CF4" text-anchor="middle">بوابة الكفيل · Login</text>
+  </g>
+</svg>

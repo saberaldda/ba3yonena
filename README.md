@@ -1,4 +1,8 @@
-<h1 align="center">Ba3yonena <span dir="rtl">(بأعيننا)</span></h1>
+<p align="center">
+  <img src="docs/logo.svg" alt="Himayemizde logo" height="80">
+</p>
+
+<h1 align="center">Himayemizde <span dir="rtl">(بأعيننا)</span></h1>
 
 <p align="center">
   <strong>Charity and orphan sponsorship platform.</strong><br>
@@ -9,11 +13,15 @@
   <a href="https://orphans.denizfeneri.org/"><strong>Live → orphans.denizfeneri.org</strong></a>
 </p>
 
+<p align="center">
+  <img src="docs/banner.svg" alt="Himayemizde — Orphan Sponsorship Platform" width="900">
+</p>
+
 ---
 
 ## What it does
 
-Ba3yonena (بأعيننا — "in our eyes") is the operating system a charity uses to run an orphan-sponsorship program end-to-end:
+Himayemizde (بأعيننا — "in our eyes") is the operating system a charity uses to run an orphan-sponsorship program end-to-end:
 
 - **For donors and sponsors** — browse active programs and projects, search vetted cases, register as a sponsor, and manage ongoing sponsorships from a dedicated portal
 - **For caseworkers** — register orphans through a guided multi-step form with built-in validation, family-member capture, and identity verification questions
